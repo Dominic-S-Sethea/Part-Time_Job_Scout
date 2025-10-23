@@ -1,0 +1,11 @@
+# TARGET_FILE: requirements.txt
+streamlit
+pydantic
+sentence-transformers
+torch
+numpy
+pandas
+pyperclip
+scikit-learn
+xml
+urllib3

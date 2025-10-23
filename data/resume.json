@@ -1,0 +1,14 @@
+{
+  "name": "Your Name",
+  "title": "AI/ML Developer",
+  "skills": ["Python", "pandas", "Streamlit", "Ollama", "XGBoost", "Financial Data"],
+  "experience": [
+    {
+      "role": "Solo Developer",
+      "project": "Aetherizon Finance",
+      "highlights": ["Built paper trading bot", "Designed canonical financial schema"]
+    }
+  ],
+  "availability_hours_per_week": 20,
+  "preferred_roles": ["AI Research Assistant", "Junior ML Engineer", "Part-Time Developer"]
+}
